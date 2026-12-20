@@ -1,0 +1,133 @@
+persona,question,strategy,hit_rate,mrr,context_precision,key_fact_recall,n_retrieved,ragas_context_recall,ragas_context_precision,retried
+career,"How many new jobs does the WEF expect to be created by 2030, and how many displaced?",similarity,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+career,"How many new jobs does the WEF expect to be created by 2030, and how many displaced?",keyword,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,"How many new jobs does the WEF expect to be created by 2030, and how many displaced?",hybrid,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,"How many new jobs does the WEF expect to be created by 2030, and how many displaced?",agentic,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,What share of workers' core skills do employers expect to change by 2030?,similarity,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,What share of workers' core skills do employers expect to change by 2030?,keyword,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+career,What share of workers' core skills do employers expect to change by 2030?,hybrid,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,What share of workers' core skills do employers expect to change by 2030?,agentic,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,Which skill is the top core skill according to the Future of Jobs Report 2025?,similarity,1.0,1.0,0.6,1.0,5,0.5,0.249999999975,False
+career,Which skill is the top core skill according to the Future of Jobs Report 2025?,keyword,1.0,1.0,0.8,1.0,5,0.5,0.3333333333,False
+career,Which skill is the top core skill according to the Future of Jobs Report 2025?,hybrid,1.0,1.0,0.8,1.0,5,0.5,0.3333333333,False
+career,Which skill is the top core skill according to the Future of Jobs Report 2025?,agentic,1.0,1.0,0.8,1.0,5,0.5,0.3333333333,False
+career,Name some of the fastest-declining jobs.,similarity,1.0,1.0,0.6,1.0,5,1.0,0.49999999995,False
+career,Name some of the fastest-declining jobs.,keyword,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+career,Name some of the fastest-declining jobs.,hybrid,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+career,Name some of the fastest-declining jobs.,agentic,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+career,"Out of 100 workers, how many will need training by 2030?",similarity,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,"Out of 100 workers, how many will need training by 2030?",keyword,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+career,"Out of 100 workers, how many will need training by 2030?",hybrid,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,"Out of 100 workers, how many will need training by 2030?",agentic,1.0,1.0,1.0,1.0,5,1.0,0.9999999999,False
+career,What adjacent roles suit an accountant who wants to change careers?,similarity,1.0,0.5,0.2,1.0,5,1.0,0.49999999995,False
+career,What adjacent roles suit an accountant who wants to change careers?,keyword,1.0,1.0,0.4,1.0,5,1.0,0.9999999999,False
+career,What adjacent roles suit an accountant who wants to change careers?,hybrid,1.0,0.5,0.4,1.0,5,1.0,0.49999999995,False
+career,What adjacent roles suit an accountant who wants to change careers?,agentic,1.0,0.5,0.4,1.0,5,1.0,0.49999999995,False
+career,What should someone do in the first 30 days of a career transition plan?,similarity,1.0,0.5,0.4,1.0,5,1.0,0.49999999995,False
+career,What should someone do in the first 30 days of a career transition plan?,keyword,1.0,1.0,0.5,1.0,4,1.0,0.9999999999,False
+career,What should someone do in the first 30 days of a career transition plan?,hybrid,1.0,1.0,0.4,1.0,5,1.0,0.9999999999,False
+career,What should someone do in the first 30 days of a career transition plan?,agentic,1.0,1.0,0.4,1.0,5,1.0,0.9999999999,False
+techdocs,What is the difference between st.cache_resource and st.cache_data?,similarity,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,What is the difference between st.cache_resource and st.cache_data?,keyword,1.0,1.0,0.5,1.0,2,1.0,0.9999999999,False
+techdocs,What is the difference between st.cache_resource and st.cache_data?,hybrid,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,What is the difference between st.cache_resource and st.cache_data?,agentic,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,How does Streamlit execute a script when the user interacts with the app?,similarity,1.0,1.0,0.8,1.0,5,1.0,0.3333333333,False
+techdocs,How does Streamlit execute a script when the user interacts with the app?,keyword,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,False
+techdocs,How does Streamlit execute a script when the user interacts with the app?,hybrid,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,How does Streamlit execute a script when the user interacts with the app?,agentic,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,How do I create a tool-calling agent in LangChain v1?,similarity,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,How do I create a tool-calling agent in LangChain v1?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+techdocs,How do I create a tool-calling agent in LangChain v1?,hybrid,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,How do I create a tool-calling agent in LangChain v1?,agentic,1.0,1.0,0.8,1.0,5,1.0,0.9999999999,False
+techdocs,What are the steps of a RAG pipeline?,similarity,1.0,1.0,0.8,1.0,5,1.0,0.49999999995,False
+techdocs,What are the steps of a RAG pipeline?,keyword,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,False
+techdocs,What are the steps of a RAG pipeline?,hybrid,1.0,1.0,0.8,1.0,5,1.0,0.49999999995,False
+techdocs,What are the steps of a RAG pipeline?,agentic,1.0,1.0,0.8,1.0,5,1.0,0.49999999995,False
+techdocs,How can I add documentation to the technical docs knowledge base?,similarity,1.0,1.0,0.2,1.0,5,1.0,0.9999999999,False
+techdocs,How can I add documentation to the technical docs knowledge base?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+techdocs,How can I add documentation to the technical docs knowledge base?,hybrid,1.0,1.0,0.2,1.0,5,1.0,0.9999999999,False
+techdocs,How can I add documentation to the technical docs knowledge base?,agentic,1.0,1.0,0.2,1.0,5,1.0,0.9999999999,False
+techdocs,Why should I pin versions in requirements.txt?,similarity,1.0,1.0,0.2,1.0,5,1.0,0.9999999999,False
+techdocs,Why should I pin versions in requirements.txt?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+techdocs,Why should I pin versions in requirements.txt?,hybrid,1.0,1.0,0.2,1.0,5,1.0,0.9999999999,False
+techdocs,Why should I pin versions in requirements.txt?,agentic,1.0,1.0,0.2,1.0,5,1.0,0.9999999999,False
+finance,What does the Sharpe ratio measure?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What does the Sharpe ratio measure?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+finance,What does the Sharpe ratio measure?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What does the Sharpe ratio measure?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,How is RSI(14) usually interpreted?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.49999999995,False
+finance,How is RSI(14) usually interpreted?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+finance,How is RSI(14) usually interpreted?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,How is RSI(14) usually interpreted?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,True
+finance,What is maximum drawdown?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What is maximum drawdown?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+finance,What is maximum drawdown?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What is maximum drawdown?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,How big should an emergency fund be before investing?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,How big should an emergency fund be before investing?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+finance,How big should an emergency fund be before investing?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,How big should an emergency fund be before investing?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What is dollar-cost averaging?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What is dollar-cost averaging?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+finance,What is dollar-cost averaging?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,What is dollar-cost averaging?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,Why do fees matter so much for long-term investors?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.3333333333,False
+finance,Why do fees matter so much for long-term investors?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+finance,Why do fees matter so much for long-term investors?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,Why do fees matter so much for long-term investors?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+finance,When should portfolios be rebalanced?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.3333333333,False
+finance,When should portfolios be rebalanced?,keyword,0.0,0.0,0.0,0.0,0,0.0,0.0,False
+finance,When should portfolios be rebalanced?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.3333333333,False
+finance,When should portfolios be rebalanced?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.3333333333,True
+health,What are the signs of a stroke?,similarity,1.0,1.0,1.0,1.0,3,1.0,0.3333333333,False
+health,What are the signs of a stroke?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+health,What are the signs of a stroke?,hybrid,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,What are the signs of a stroke?,agentic,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,Which types of evidence are the most reliable?,similarity,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,Which types of evidence are the most reliable?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+health,Which types of evidence are the most reliable?,hybrid,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,Which types of evidence are the most reliable?,agentic,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,True
+health,Do FDA adverse event reports prove a drug caused a side effect?,similarity,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,False
+health,Do FDA adverse event reports prove a drug caused a side effect?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+health,Do FDA adverse event reports prove a drug caused a side effect?,hybrid,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,False
+health,Do FDA adverse event reports prove a drug caused a side effect?,agentic,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,False
+health,What should someone do if they have thoughts of suicide?,similarity,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,What should someone do if they have thoughts of suicide?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+health,What should someone do if they have thoughts of suicide?,hybrid,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,False
+health,What should someone do if they have thoughts of suicide?,agentic,1.0,1.0,1.0,1.0,3,1.0,0.9999999999,True
+health,What questions should I ask my doctor at an appointment?,similarity,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,What questions should I ask my doctor at an appointment?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+health,What questions should I ask my doctor at an appointment?,hybrid,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,What questions should I ask my doctor at an appointment?,agentic,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,True
+health,What are signs of anaphylaxis?,similarity,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,What are signs of anaphylaxis?,keyword,1.0,1.0,1.0,1.0,2,1.0,0.9999999999,False
+health,What are signs of anaphylaxis?,hybrid,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+health,What are signs of anaphylaxis?,agentic,1.0,1.0,1.0,1.0,3,1.0,0.49999999995,False
+legal,How do you compute a deadline under FRCP 6(a)?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.49999999995,False
+legal,How do you compute a deadline under FRCP 6(a)?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+legal,How do you compute a deadline under FRCP 6(a)?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,How do you compute a deadline under FRCP 6(a)?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,True
+legal,How long does a defendant have to answer a federal complaint?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.3333333333,False
+legal,How long does a defendant have to answer a federal complaint?,keyword,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,How long does a defendant have to answer a federal complaint?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,How long does a defendant have to answer a federal complaint?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What is the difference between primary and secondary authority?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What is the difference between primary and secondary authority?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+legal,What is the difference between primary and secondary authority?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What is the difference between primary and secondary authority?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What does IRAC stand for?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What does IRAC stand for?,keyword,1.0,1.0,1.0,1.0,1,1.0,0.9999999999,False
+legal,What does IRAC stand for?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What does IRAC stand for?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,True
+legal,What is the deadline for a notice of appeal in a federal civil case?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.49999999995,False
+legal,What is the deadline for a notice of appeal in a federal civil case?,keyword,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What is the deadline for a notice of appeal in a federal civil case?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,What is the deadline for a notice of appeal in a federal civil case?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,How is a Supreme Court case cited in Bluebook style?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.3333333333,False
+legal,How is a Supreme Court case cited in Bluebook style?,keyword,1.0,1.0,1.0,1.0,4,1.0,0.9999999999,False
+legal,How is a Supreme Court case cited in Bluebook style?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.49999999995,False
+legal,How is a Supreme Court case cited in Bluebook style?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.49999999995,False
+legal,Where can I find free US primary law online?,similarity,1.0,1.0,1.0,1.0,4,1.0,0.8333333332916666,False
+legal,Where can I find free US primary law online?,keyword,1.0,1.0,1.0,1.0,4,1.0,0.4166666666458333,False
+legal,Where can I find free US primary law online?,hybrid,1.0,1.0,1.0,1.0,4,1.0,0.499999999975,False
+legal,Where can I find free US primary law online?,agentic,1.0,1.0,1.0,1.0,4,1.0,0.499999999975,False

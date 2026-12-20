@@ -1,0 +1,22 @@
+{
+  "id": "public_holidays_worldwide",
+  "name": "Public holidays worldwide (no-code example)",
+  "icon": "📅",
+  "description": "Example of a no-code HTTP plugin: public holidays for 100+ countries from the Nager.Date API.",
+  "author": "admin",
+  "version": "1.0",
+  "personas": ["legal", "finance", "career"],
+  "enabled_by_default": false,
+  "requires_approval": false,
+  "tool": {
+    "name": "get_public_holidays",
+    "description": "Public holidays for a country and year (Nager.Date). Use for non-UK holiday questions, deadlines and market closures. country = 2-letter ISO code such as US, NG, DE.",
+    "url": "https://date.nager.at/api/v3/PublicHolidays/{year}/{country}",
+    "params": {
+      "year": {"type": "integer", "description": "Calendar year, e.g. 2027"},
+      "country": {"type": "string", "description": "2-letter ISO country code, e.g. NG"}
+    },
+    "result_path": "",
+    "max_items": 30
+  }
+}

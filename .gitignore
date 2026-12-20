@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+vectorstore/
+.pytest_cache/
+.fastembed_cache/
+eval/results/*
+!eval/results/.gitkeep
+# runtime data (database, encryption key, logs) — never commit
+data/
+logs/
+.ruff_cache/
+*.zip
